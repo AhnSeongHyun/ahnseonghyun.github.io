@@ -15,12 +15,16 @@ dev = [
     "ruff>=0.12",
 ]
 
+[tool.uv]
+# Markdown 3.11+ leaves `** text **` (inner spaces) unrendered, which breaks 70+ old posts.
+constraint-dependencies = ["markdown<3.11"]
+
 [tool.ruff]
 line-length = 100
 target-version = "py312"
 
 [tool.ruff.lint]
-# Explicit rule set so results do not drift with ruff defaults (CI installs latest).
+# Explicit rule set so results do not drift with ruff defaults.
 select = ["E", "F", "W", "I", "UP", "B", "SIM"]
 ignore = ["E501"]  # line length is handled by ruff format
 
