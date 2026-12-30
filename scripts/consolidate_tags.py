@@ -134,6 +134,7 @@ CONSOLIDATION_RULES = {
     "MySQL": ["mysql", "MySQL", "MYSQL", "MySql"],
     "Docker": ["docker", "Docker", "DOCKER"],
     "AWS": ["aws", "AWS", "Aws"],
+    "AWS re:invent": ["aws re:invent", "AWS re:invent", "AWS re:Invent"],
     "Xcode": ["xcode", "Xcode", "XCODE", "XCode"],
     # Technologies
     "API": ["api", "Api", "API", "OpenAPI", "Open API"],
@@ -291,6 +292,10 @@ CONSOLIDATION_RULES = {
         "한우찾기 2.4.0",
         "한우찾기 후기",
     ],
+    # Case variants: the more frequent spelling wins, so most tag URLs stay valid
+    "ai": ["ai", "AI"],
+    "cto": ["cto", "CTO"],
+    "Performance": ["performance", "Performance"],
     # Additional technical tools
     "Hadoop": ["Hadoop", "hadoop", "하둡", "하웁", "하둡설치"],
     "kafka": ["kafka", "Kafka", "카프카"],

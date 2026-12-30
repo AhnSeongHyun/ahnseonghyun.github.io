@@ -4,7 +4,7 @@ author: 'ash84'
 pub_date: '2026-01-26'
 description: 'career --continue'
 featured_image: ''
-tags: ['career', 'developer', 'CTO', 'Leadership']
+tags: ['career', 'developer', 'cto', 'Leadership']
 ---
 
 어떻게 하면 오랫동안 한 회사에서 일을 계속 할 수 있을까? 하는 생각들이 요즘 많이 들고 있다. CTO, Head of tech 같은 리딩 역할을 하면서 많은 엔지니어 리드들을 만나왔지만 생각보다 그들은 오래 가지를 못했다.(오래다니는게 만능도 아니다.) 사실 나도 그동안 다른 리더분들을 인터뷰/커피챗을 하면서도 기술이나 생각, 매니저 스킬적인 인사이트를 많이 얻으려고 해왔지, 사실 회사에서 오랫동안 어떻게 다닐지는 그동안 고민하거나 물어보지 않았다. 
