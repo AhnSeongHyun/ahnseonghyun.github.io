@@ -10,8 +10,9 @@
 - GitHub: https://github.com/AhnSeongHyun/
 - LinkedIn: https://www.linkedin.com/in/seonghyun-ahn-9098a640/
 
-## 최근 글 (970편 중 50편)
+## 최근 글 (971편 중 50편)
 
+- [2026 AWS re:invent 관람기-DAY1](https://ash84.io/2026/12/25/2026-aws-reinvent-day1/) (2026-12-25): AWS re:Invent 2026 참관기 1일차. 라스베가스 도착부터 SWAG 수령, 한국인의 밤까지
 - [영화 오디세이 - 그리스판 레버넌트](https://ash84.io/2026/08/08/movie-odyssey/) (2026-08-08): 크리스토퍼 놀란 감독의 <오디세이>를 IMAX로 보고 남긴 감상. 좋았던 연출과 아쉬웠던 부분들
 - [호프와 스파이더맨 브랜드 뉴 데이](https://ash84.io/2026/08/02/hope-and-spiderman/) (2026-08-02): 호프와 스파이더맨: 브랜드 뉴 데이 두 편을 보고 느낀 점
 - [요즘 관심사 - AI Native Company](https://ash84.io/2026/07/11/ai-native-company-platform-hyper/) (2026-07-11): 저는 요즘 이러고 AI랑 놀고 있어요
@@ -61,7 +62,6 @@
 - [[책] 개발자로 살아남기](https://ash84.io/2023/04/29/book-survive-as-a-developer/) (2023-04-29): 이 책을 다 처음부터 끝까지 다 읽지는 못했고, 읽었던 부분에서 기억에 남는 부분을 발췌해서 사견을 기록한다. 테크니컬 리드
 - [2023 1분기 회고](https://ash84.io/2023/04/23/retrospective-2023-1-quarter/) (2023-04-23): '매년 연말회고를 했었는데 시간이 참 빠르게 가는것 같아서 분기별 회고를 올해부터는 해보려고 한다. 지극히 개인적인 내용들일것
 - [퇴사의 과정에 지켜야 하는 것들](https://ash84.io/2023/03/11/things-to-keep-in-mind-about-the-exit-process/) (2023-03-11): '퇴사들을 보면서 나도 많이 퇴사를 해봤기에 여러가지 생각들이 든다. 몇가지 내가 퇴사를 할때의 원칙들을 적어본다.
-- [[책] 초격차(draft)](https://ash84.io/2023/03/05/초격차/) (2023-03-05): 초격차
 
 ## 주요 태그 (상위 20)
 

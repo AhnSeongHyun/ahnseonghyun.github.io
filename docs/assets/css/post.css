@@ -35,6 +35,7 @@
 /* content */
 .post-content { padding-top: 36px; }
 .post-content > * + * { margin-top: 1.45em; }
+.post-content p, .post-content li { word-break: normal; }
 .post-content h1, .post-content h2, .post-content h3, .post-content h4 {
   font-weight: 600;
   line-height: 1.4;

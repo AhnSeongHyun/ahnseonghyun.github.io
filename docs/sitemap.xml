@@ -2,11 +2,15 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://ash84.io/</loc>
-    <lastmod>2026-11-06</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://ash84.io/tags/</loc>
-    <lastmod>2026-11-06</lastmod>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ash84.io/2026/12/25/2026-aws-reinvent-day1/</loc>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://ash84.io/2026/08/08/movie-odyssey/</loc>
@@ -38,7 +42,7 @@
   </url>
   <url>
     <loc>https://ash84.io/2026/01/27/claude-mcp/</loc>
-    <lastmod>2026-01-27</lastmod>
+    <lastmod>2026-02-04</lastmod>
   </url>
   <url>
     <loc>https://ash84.io/2026/01/26/continue-what-to-do/</loc>
@@ -70,7 +74,7 @@
   </url>
   <url>
     <loc>https://ash84.io/2025/07/08/move-to-markdown-based-blog/</loc>
-    <lastmod>2025-07-08</lastmod>
+    <lastmod>2025-07-09</lastmod>
   </url>
   <url>
     <loc>https://ash84.io/2025/05/13/regret/</loc>
@@ -102,7 +106,7 @@
   </url>
   <url>
     <loc>https://ash84.io/2024/09/08/time-age-experience-memories/</loc>
-    <lastmod>2026-11-06</lastmod>
+    <lastmod>2026-11-07</lastmod>
   </url>
   <url>
     <loc>https://ash84.io/2024/09/02/2024-summer-vacation/</loc>
@@ -110,7 +114,7 @@
   </url>
   <url>
     <loc>https://ash84.io/2024/08/16/the-era-of-self-service-with-ai/</loc>
-    <lastmod>2026-11-06</lastmod>
+    <lastmod>2026-11-07</lastmod>
   </url>
   <url>
     <loc>https://ash84.io/2024/06/29/dream-and-money/</loc>
@@ -258,7 +262,7 @@
   </url>
   <url>
     <loc>https://ash84.io/2022/02/20/divide-and-conquer-in-real-life/</loc>
-    <lastmod>2026-11-06</lastmod>
+    <lastmod>2026-11-07</lastmod>
   </url>
   <url>
     <loc>https://ash84.io/2022/01/14/review-重版出来/</loc>
@@ -1234,7 +1238,7 @@
   </url>
   <url>
     <loc>https://ash84.io/2014/03/14/-ed-95-9c-ec-9a-b0-ec-b0-be-ea-b8-b0-245-ios--ec-97-85-eb-8d-b0-ec-9d-b4-ed-8a-b8/</loc>
-    <lastmod>2014-03-14</lastmod>
+    <lastmod>2026-01-17</lastmod>
   </url>
   <url>
     <loc>https://ash84.io/2014/02/24/pypi--ec-98-ac-eb-a6-ac-ea-b8-b0--ec-a0-95-eb-a6-ac/</loc>
@@ -1362,11 +1366,11 @@
   </url>
   <url>
     <loc>https://ash84.io/2013/10/15/ios-backgroundforeground-remotenotification--ea-b5-ac-eb-b3-84-ed-95-98-ea-b8-b0/</loc>
-    <lastmod>2013-10-15</lastmod>
+    <lastmod>2026-01-17</lastmod>
   </url>
   <url>
     <loc>https://ash84.io/2013/10/09/ios--eb-b0-b1-ea-b7-b8-eb-9d-bc-ec-9a-b4-eb-93-9c--ea-b4-80-eb-a0-a8--ec-9d-b4-ec-8a-88--ec-a0-95-eb-a6-ac/</loc>
-    <lastmod>2013-10-09</lastmod>
+    <lastmod>2026-01-17</lastmod>
   </url>
   <url>
     <loc>https://ash84.io/2013/10/08/wwdc2013-corebluetooth--ea-b4-80-eb-a0-a8--ec-9e-90-eb-a3-8c/</loc>
@@ -1378,11 +1382,11 @@
   </url>
   <url>
     <loc>https://ash84.io/2013/10/06/css-pattern-style/</loc>
-    <lastmod>2013-10-06</lastmod>
+    <lastmod>2026-01-17</lastmod>
   </url>
   <url>
     <loc>https://ash84.io/2013/10/04/-ed-95-9c-ec-9a-b0-ec-b0-be-ea-b8-b0-240-ios7--ea-b0-9c-eb-b0-9c-ea-b8-b0/</loc>
-    <lastmod>2013-10-04</lastmod>
+    <lastmod>2026-01-17</lastmod>
   </url>
   <url>
     <loc>https://ash84.io/2013/10/01/ios-uiview-border/</loc>
@@ -1494,11 +1498,11 @@
   </url>
   <url>
     <loc>https://ash84.io/2013/08/03/hadoop-standalone--eb-aa-a8-eb-93-9c-ec-97-90-ec-84-9c-wordcount--ec-8b-a4-ed-96-89-ed-95-98-ea-b8-b0/</loc>
-    <lastmod>2013-08-03</lastmod>
+    <lastmod>2026-01-17</lastmod>
   </url>
   <url>
     <loc>https://ash84.io/2013/08/03/hadoop--ec-84-a4-ec-b9-98-ed-95-98-ea-b8-b0/</loc>
-    <lastmod>2013-08-03</lastmod>
+    <lastmod>2026-01-17</lastmod>
   </url>
   <url>
     <loc>https://ash84.io/2013/08/01/-ec-9d-b8-ec-83-9d-ec-9d-b4-eb-9d-bc-eb-8a-94--ec-97-ac-ec-a0-95/</loc>
@@ -1870,7 +1874,7 @@
   </url>
   <url>
     <loc>https://ash84.io/2013/01/11/java-gson-wrapping/</loc>
-    <lastmod>2013-01-11</lastmod>
+    <lastmod>2026-01-17</lastmod>
   </url>
   <url>
     <loc>https://ash84.io/2013/01/10/java-linkedhashset-example/</loc>
@@ -2174,7 +2178,7 @@
   </url>
   <url>
     <loc>https://ash84.io/2012/09/20/deview2012/</loc>
-    <lastmod>2012-09-20</lastmod>
+    <lastmod>2026-01-17</lastmod>
   </url>
   <url>
     <loc>https://ash84.io/2012/09/15/-ec-9d-b4-ec-8a-88-ea-b4-80-eb-a6-ac--ec-8b-9c-ec-8a-a4-ed-85-9c-ec-97-90--eb-8c-80-ed-95-9c--ea-b3-a0-ec-b0-b0/</loc>
@@ -2202,7 +2206,7 @@
   </url>
   <url>
     <loc>https://ash84.io/2012/08/29/-eb-9d-bc-ec-9d-b4-eb-b8-8c-eb-9f-ac-eb-a6-ac--ea-b0-9c-eb-b0-9c--ec-8b-9c-ec-9d-b4-ec-9e-91/</loc>
-    <lastmod>2012-08-29</lastmod>
+    <lastmod>2026-01-17</lastmod>
   </url>
   <url>
     <loc>https://ash84.io/2012/08/28/ios-nsstring-trim/</loc>
@@ -2306,7 +2310,7 @@
   </url>
   <url>
     <loc>https://ash84.io/2012/06/10/-ea-b9-80-ec-a7-84-ed-83-9c--ea-b5-90-ec-88-98-eb-8b-98-ec-9d-98-clean-code--ec-84-a4-eb-aa-85/</loc>
-    <lastmod>2012-06-10</lastmod>
+    <lastmod>2026-01-17</lastmod>
   </url>
   <url>
     <loc>https://ash84.io/2012/05/24/python--ed-8a-b9-ec-a0-95-eb-a1-9c-ea-b7-b8--ed-8c-8c-ec-9d-bc--ec-9d-b4-eb-a9-94-ec-9d-bc-eb-a1-9c--ec-a0-84-eb-8b-ac-ed-95-98-ea-b8-b0/</loc>
@@ -2346,7 +2350,7 @@
   </url>
   <url>
     <loc>https://ash84.io/2012/03/17/cleancode--ec-a1-b0-ea-b1-b4-eb-ac-b8-ec-9d-98--ec-ba-a1-ec-8a-90-ed-99-94-eb-a5-bc--ed-95-98-ec-9e-90/</loc>
-    <lastmod>2012-03-17</lastmod>
+    <lastmod>2026-01-17</lastmod>
   </url>
   <url>
     <loc>https://ash84.io/2012/03/03/c-wmi-eb-a5-bc--ec-9d-b4-ec-9a-a9-ed-95-9c--ed-98-84-ec-9e-ac--eb-a9-94-eb-aa-a8-eb-a6-ac--ec-82-ac-ec-9a-a9-eb-9f-89--ea-b5-ac-ed-95-98-ea-b8-b0/</loc>
@@ -2402,7 +2406,7 @@
   </url>
   <url>
     <loc>https://ash84.io/2011/11/24/cc-ishangulchar-inputtext--ec-9e-85-eb-a0-a5--eb-ac-b8-ec-9e-90-ec-97-b4--ed-95-9c-ea-b8-80--ed-8c-90-eb-8b-a8/</loc>
-    <lastmod>2011-11-24</lastmod>
+    <lastmod>2026-01-17</lastmod>
   </url>
   <url>
     <loc>https://ash84.io/2011/11/18/java-md5/</loc>
@@ -2438,7 +2442,7 @@
   </url>
   <url>
     <loc>https://ash84.io/2011/10/25/app--ed-95-9c-ec-9a-b0-ec-b0-be-ea-b8-b0-21--ec-b6-9c-ec-8b-9c/</loc>
-    <lastmod>2011-10-25</lastmod>
+    <lastmod>2026-01-17</lastmod>
   </url>
   <url>
     <loc>https://ash84.io/2011/10/18/svn-commit--ec-8b-9c-could-not-use-external-editor-to-fetch-log-message/</loc>
@@ -2598,7 +2602,7 @@
   </url>
   <url>
     <loc>https://ash84.io/2011/05/31/-eb-92-a4-eb-8a-a6-ea-b2-8c--ec-93-b0-eb-8a-94--ed-95-9c-ec-9a-b0-ec-b0-be-ea-b8-b0--ec-96-b4-ed-94-8c--ed-9b-84-ea-b8-b0/</loc>
-    <lastmod>2011-05-31</lastmod>
+    <lastmod>2026-01-17</lastmod>
   </url>
   <url>
     <loc>https://ash84.io/2011/05/25/c-single-ton/</loc>
@@ -2622,7 +2626,7 @@
   </url>
   <url>
     <loc>https://ash84.io/2011/05/07/ios--ec-9e-90-eb-8f-99--ea-b0-9c-ec-9b-94-ec-88-98--ea-b3-84-ec-82-b0--ec-bd-94-eb-93-9c/</loc>
-    <lastmod>2011-05-07</lastmod>
+    <lastmod>2026-01-17</lastmod>
   </url>
   <url>
     <loc>https://ash84.io/2011/05/06/ios-uialertview-uiactivityindicatorview/</loc>
@@ -2634,11 +2638,11 @@
   </url>
   <url>
     <loc>https://ash84.io/2011/05/03/app--ed-95-9c-ec-9a-b0-ec-b0-be-ea-b8-b0-v20--ec-b6-9c-ec-8b-9c/</loc>
-    <lastmod>2011-05-03</lastmod>
+    <lastmod>2026-01-17</lastmod>
   </url>
   <url>
     <loc>https://ash84.io/2011/05/03/-ed-95-9c-ec-9a-b0-ec-b0-be-ea-b8-b0-v20--ed-94-84-eb-a1-9c-eb-aa-a8-ec-85-98--eb-8f-99-ec-98-81-ec-83-81/</loc>
-    <lastmod>2011-05-03</lastmod>
+    <lastmod>2026-01-17</lastmod>
   </url>
   <url>
     <loc>https://ash84.io/2011/04/23/-ed-95-9c-ec-9a-b0-ec-b0-be-ea-b8-b0--ed-85-8c-ec-8a-a4-ed-8a-b8--ed-8e-98-ec-9d-b4-ec-a7-80hanwoo-test-page/</loc>
@@ -2658,7 +2662,7 @@
   </url>
   <url>
     <loc>https://ash84.io/2011/03/25/-ed-95-9c-ec-9a-b0-ec-b0-be-ea-b8-b0--ec-96-b4-ed-94-8c--ec-b6-9c-ec-8b-9c/</loc>
-    <lastmod>2011-03-25</lastmod>
+    <lastmod>2026-01-17</lastmod>
   </url>
   <url>
     <loc>https://ash84.io/2011/03/14/ios--eb-8b-b9-ec-8b-a0-ec-9d-98--ec-95-b1-ec-97-90--eb-a1-9c-eb-94-a9-ed-99-94-eb-a9-b4-ec-9d-84--eb-84-a3-ec-96-b4-ec-a3-bc-eb-8a-94--ec-84-bc-ec-8a-/</loc>
@@ -2806,7 +2810,7 @@
   </url>
   <url>
     <loc>https://ash84.io/2010/11/07/inside-paul-smith/</loc>
-    <lastmod>2010-11-07</lastmod>
+    <lastmod>2026-01-17</lastmod>
   </url>
   <url>
     <loc>https://ash84.io/2010/10/31/-eb-82-98-eb-8f-84--eb-a7-a5-eb-b6-81--ed-94-84-eb-a1-9c--ec-83-80-eb-8b-a4--ea-b5-90-ec-9c-a1-ed-95-a0-ec-9d-b8--eb-b0-9b-eb-8a-94-eb-b2-95/</loc>
@@ -3194,7 +3198,7 @@
   </url>
   <url>
     <loc>https://ash84.io/2009/11/20/-eb-8f-85-ec-9d-bc-ec-9d-98--ec-8b-9d-eb-8b-b9/</loc>
-    <lastmod>2009-11-20</lastmod>
+    <lastmod>2026-01-17</lastmod>
   </url>
   <url>
     <loc>https://ash84.io/2009/11/20/-eb-8b-a4-ec-9d-b4-ed-95-98-ec-93-b0--ec-bd-94-ed-8e-9c--ec-8b-9c-ec-8a-b9--eb-8f-99-ec-98-81-ec-83-81/</loc>
@@ -3470,7 +3474,7 @@
   </url>
   <url>
     <loc>https://ash84.io/2009/08/08/book--ed-96-89-eb-b3-b5-ed-95-9c--eb-a7-88-ec-9d-b4-eb-84-88--ed-99-a9-ec-9d-98-ea-b1-b4/</loc>
-    <lastmod>2009-08-08</lastmod>
+    <lastmod>2026-01-17</lastmod>
   </url>
   <url>
     <loc>https://ash84.io/2009/08/08/-ec-97-ac-ec-9e-90-ea-b0-80--ed-95-84-ec-9a-94-ed-95-b4/</loc>
@@ -3534,7 +3538,7 @@
   </url>
   <url>
     <loc>https://ash84.io/2009/05/17/-ec-83-81-ec-83-81-eb-a7-8c-ec-9d-80--ec-9c-a0-eb-9f-bd-ec-9d-98--ed-95-9c--ea-b9-8c-ed-8e-98-ec-97-90/</loc>
-    <lastmod>2009-05-17</lastmod>
+    <lastmod>2026-01-17</lastmod>
   </url>
   <url>
     <loc>https://ash84.io/2009/05/16/-eb-aa-a8-eb-b0-94-ec-9d-bc--ec-96-b4-ed-94-8c-eb-a6-ac-ec-bc-80-ec-9d-b4-ec-85-98-ec-9c-bc-eb-a1-9c--eb-8f-88--eb-b2-8c-ea-b3-a0--ec-8b-b6-eb-8b-a4-e/</loc>
@@ -3910,11 +3914,11 @@
   </url>
   <url>
     <loc>https://ash84.io/tags/API/</loc>
-    <lastmod>2026-11-06</lastmod>
+    <lastmod>2026-11-07</lastmod>
   </url>
   <url>
     <loc>https://ash84.io/tags/AWS/</loc>
-    <lastmod>2023-12-30</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://ash84.io/tags/Android/</loc>
@@ -3938,7 +3942,7 @@
   </url>
   <url>
     <loc>https://ash84.io/tags/C-C++/</loc>
-    <lastmod>2012-08-28</lastmod>
+    <lastmod>2026-01-17</lastmod>
   </url>
   <url>
     <loc>https://ash84.io/tags/CDMA/</loc>
@@ -3962,7 +3966,7 @@
   </url>
   <url>
     <loc>https://ash84.io/tags/C언어/</loc>
-    <lastmod>2011-11-24</lastmod>
+    <lastmod>2026-01-17</lastmod>
   </url>
   <url>
     <loc>https://ash84.io/tags/DDD/</loc>
@@ -4018,7 +4022,7 @@
   </url>
   <url>
     <loc>https://ash84.io/tags/GSON/</loc>
-    <lastmod>2013-01-11</lastmod>
+    <lastmod>2026-01-17</lastmod>
   </url>
   <url>
     <loc>https://ash84.io/tags/Git/</loc>
@@ -4034,7 +4038,7 @@
   </url>
   <url>
     <loc>https://ash84.io/tags/HDFS/</loc>
-    <lastmod>2013-08-03</lastmod>
+    <lastmod>2026-01-17</lastmod>
   </url>
   <url>
     <loc>https://ash84.io/tags/HL7/</loc>
@@ -4046,7 +4050,7 @@
   </url>
   <url>
     <loc>https://ash84.io/tags/Hadoop/</loc>
-    <lastmod>2013-08-03</lastmod>
+    <lastmod>2026-01-17</lastmod>
   </url>
   <url>
     <loc>https://ash84.io/tags/HashMap/</loc>
@@ -4078,7 +4082,7 @@
   </url>
   <url>
     <loc>https://ash84.io/tags/IsHangul()/</loc>
-    <lastmod>2012-01-09</lastmod>
+    <lastmod>2026-01-17</lastmod>
   </url>
   <url>
     <loc>https://ash84.io/tags/It/</loc>
@@ -4094,7 +4098,7 @@
   </url>
   <url>
     <loc>https://ash84.io/tags/JSON/</loc>
-    <lastmod>2017-06-15</lastmod>
+    <lastmod>2026-01-17</lastmod>
   </url>
   <url>
     <loc>https://ash84.io/tags/JSONKit/</loc>
@@ -4110,7 +4114,7 @@
   </url>
   <url>
     <loc>https://ash84.io/tags/KTH/</loc>
-    <lastmod>2012-09-20</lastmod>
+    <lastmod>2026-01-17</lastmod>
   </url>
   <url>
     <loc>https://ash84.io/tags/Keyboard/</loc>
@@ -4170,7 +4174,7 @@
   </url>
   <url>
     <loc>https://ash84.io/tags/Monthly App Project/</loc>
-    <lastmod>2011-03-25</lastmod>
+    <lastmod>2026-01-17</lastmod>
   </url>
   <url>
     <loc>https://ash84.io/tags/MySQL/</loc>
@@ -4178,7 +4182,7 @@
   </url>
   <url>
     <loc>https://ash84.io/tags/NHN/</loc>
-    <lastmod>2012-09-20</lastmod>
+    <lastmod>2026-01-17</lastmod>
   </url>
   <url>
     <loc>https://ash84.io/tags/NSCoding/</loc>
@@ -4186,7 +4190,7 @@
   </url>
   <url>
     <loc>https://ash84.io/tags/NSDATE/</loc>
-    <lastmod>2015-04-16</lastmod>
+    <lastmod>2026-01-17</lastmod>
   </url>
   <url>
     <loc>https://ash84.io/tags/NSDate 변환/</loc>
@@ -4266,11 +4270,11 @@
   </url>
   <url>
     <loc>https://ash84.io/tags/SVProgressHUD/</loc>
-    <lastmod>2013-12-28</lastmod>
+    <lastmod>2026-01-17</lastmod>
   </url>
   <url>
     <loc>https://ash84.io/tags/SearchHanwoo/</loc>
-    <lastmod>2012-08-29</lastmod>
+    <lastmod>2026-01-17</lastmod>
   </url>
   <url>
     <loc>https://ash84.io/tags/Serial Port/</loc>
@@ -4370,7 +4374,7 @@
   </url>
   <url>
     <loc>https://ash84.io/tags/ai/</loc>
-    <lastmod>2026-11-06</lastmod>
+    <lastmod>2026-11-07</lastmod>
   </url>
   <url>
     <loc>https://ash84.io/tags/aix/</loc>
@@ -4378,7 +4382,7 @@
   </url>
   <url>
     <loc>https://ash84.io/tags/algorithm/</loc>
-    <lastmod>2026-11-06</lastmod>
+    <lastmod>2026-11-07</lastmod>
   </url>
   <url>
     <loc>https://ash84.io/tags/ansible/</loc>
@@ -4398,7 +4402,7 @@
   </url>
   <url>
     <loc>https://ash84.io/tags/background/</loc>
-    <lastmod>2013-10-15</lastmod>
+    <lastmod>2026-01-17</lastmod>
   </url>
   <url>
     <loc>https://ash84.io/tags/bada/</loc>
@@ -4406,19 +4410,19 @@
   </url>
   <url>
     <loc>https://ash84.io/tags/beer/</loc>
-    <lastmod>2009-11-20</lastmod>
+    <lastmod>2026-01-17</lastmod>
   </url>
   <url>
     <loc>https://ash84.io/tags/best-practices/</loc>
-    <lastmod>2013-07-06</lastmod>
+    <lastmod>2026-01-17</lastmod>
   </url>
   <url>
     <loc>https://ash84.io/tags/blog/</loc>
-    <lastmod>2025-07-08</lastmod>
+    <lastmod>2025-07-09</lastmod>
   </url>
   <url>
     <loc>https://ash84.io/tags/bluetooth/</loc>
-    <lastmod>2013-10-09</lastmod>
+    <lastmod>2026-01-17</lastmod>
   </url>
   <url>
     <loc>https://ash84.io/tags/book/</loc>
@@ -4454,7 +4458,7 @@
   </url>
   <url>
     <loc>https://ash84.io/tags/clean-code/</loc>
-    <lastmod>2013-01-11</lastmod>
+    <lastmod>2026-01-17</lastmod>
   </url>
   <url>
     <loc>https://ash84.io/tags/cocoa design pattern/</loc>
@@ -4470,11 +4474,11 @@
   </url>
   <url>
     <loc>https://ash84.io/tags/conference/</loc>
-    <lastmod>2022-10-19</lastmod>
+    <lastmod>2026-01-17</lastmod>
   </url>
   <url>
     <loc>https://ash84.io/tags/css/</loc>
-    <lastmod>2016-12-06</lastmod>
+    <lastmod>2026-01-17</lastmod>
   </url>
   <url>
     <loc>https://ash84.io/tags/cto/</loc>
@@ -4502,7 +4506,7 @@
   </url>
   <url>
     <loc>https://ash84.io/tags/dev/</loc>
-    <lastmod>2026-01-10</lastmod>
+    <lastmod>2026-01-17</lastmod>
   </url>
   <url>
     <loc>https://ash84.io/tags/dev-meetup.github.io/</loc>
@@ -4510,7 +4514,7 @@
   </url>
   <url>
     <loc>https://ash84.io/tags/devMomo/</loc>
-    <lastmod>2011-05-31</lastmod>
+    <lastmod>2026-01-17</lastmod>
   </url>
   <url>
     <loc>https://ash84.io/tags/developer/</loc>
@@ -4538,7 +4542,7 @@
   </url>
   <url>
     <loc>https://ash84.io/tags/essay/</loc>
-    <lastmod>2026-11-06</lastmod>
+    <lastmod>2026-11-07</lastmod>
   </url>
   <url>
     <loc>https://ash84.io/tags/euckr/</loc>
@@ -4598,7 +4602,7 @@
   </url>
   <url>
     <loc>https://ash84.io/tags/html/</loc>
-    <lastmod>2013-10-06</lastmod>
+    <lastmod>2026-01-17</lastmod>
   </url>
   <url>
     <loc>https://ash84.io/tags/http/</loc>
@@ -4606,7 +4610,7 @@
   </url>
   <url>
     <loc>https://ash84.io/tags/iOS/</loc>
-    <lastmod>2015-06-07</lastmod>
+    <lastmod>2026-01-17</lastmod>
   </url>
   <url>
     <loc>https://ash84.io/tags/image download/</loc>
@@ -4622,7 +4626,7 @@
   </url>
   <url>
     <loc>https://ash84.io/tags/ios-development/</loc>
-    <lastmod>2017-04-17</lastmod>
+    <lastmod>2026-01-17</lastmod>
   </url>
   <url>
     <loc>https://ash84.io/tags/ios7/</loc>
@@ -4670,7 +4674,7 @@
   </url>
   <url>
     <loc>https://ash84.io/tags/library/</loc>
-    <lastmod>2014-01-13</lastmod>
+    <lastmod>2026-01-17</lastmod>
   </url>
   <url>
     <loc>https://ash84.io/tags/list/</loc>
@@ -4702,7 +4706,7 @@
   </url>
   <url>
     <loc>https://ash84.io/tags/markdown/</loc>
-    <lastmod>2025-07-08</lastmod>
+    <lastmod>2025-07-09</lastmod>
   </url>
   <url>
     <loc>https://ash84.io/tags/maven/</loc>
@@ -4754,7 +4758,7 @@
   </url>
   <url>
     <loc>https://ash84.io/tags/open-source/</loc>
-    <lastmod>2019-09-20</lastmod>
+    <lastmod>2026-01-17</lastmod>
   </url>
   <url>
     <loc>https://ash84.io/tags/parsing/</loc>
@@ -4766,7 +4770,7 @@
   </url>
   <url>
     <loc>https://ash84.io/tags/pattern/</loc>
-    <lastmod>2013-10-06</lastmod>
+    <lastmod>2026-01-17</lastmod>
   </url>
   <url>
     <loc>https://ash84.io/tags/pil/</loc>
@@ -4810,7 +4814,7 @@
   </url>
   <url>
     <loc>https://ash84.io/tags/redis/</loc>
-    <lastmod>2013-04-19</lastmod>
+    <lastmod>2026-01-17</lastmod>
   </url>
   <url>
     <loc>https://ash84.io/tags/remote/</loc>
@@ -4918,7 +4922,7 @@
   </url>
   <url>
     <loc>https://ash84.io/tags/tutorial/</loc>
-    <lastmod>2019-06-15</lastmod>
+    <lastmod>2026-01-17</lastmod>
   </url>
   <url>
     <loc>https://ash84.io/tags/uHealthcare 2008/</loc>
@@ -4986,7 +4990,7 @@
   </url>
   <url>
     <loc>https://ash84.io/tags/까페/</loc>
-    <lastmod>2011-09-11</lastmod>
+    <lastmod>2026-01-17</lastmod>
   </url>
   <url>
     <loc>https://ash84.io/tags/꿈/</loc>
@@ -5030,7 +5034,7 @@
   </url>
   <url>
     <loc>https://ash84.io/tags/독일/</loc>
-    <lastmod>2010-01-08</lastmod>
+    <lastmod>2026-01-17</lastmod>
   </url>
   <url>
     <loc>https://ash84.io/tags/돈/</loc>
@@ -5138,7 +5142,7 @@
   </url>
   <url>
     <loc>https://ash84.io/tags/쇠고기이력조회/</loc>
-    <lastmod>2011-10-25</lastmod>
+    <lastmod>2026-01-17</lastmod>
   </url>
   <url>
     <loc>https://ash84.io/tags/스마트폰/</loc>
@@ -5178,7 +5182,7 @@
   </url>
   <url>
     <loc>https://ash84.io/tags/안성현/</loc>
-    <lastmod>2016-01-03</lastmod>
+    <lastmod>2026-01-17</lastmod>
   </url>
   <url>
     <loc>https://ash84.io/tags/알림/</loc>
@@ -5250,7 +5254,7 @@
   </url>
   <url>
     <loc>https://ash84.io/tags/윤종신/</loc>
-    <lastmod>2011-03-03</lastmod>
+    <lastmod>2026-01-17</lastmod>
   </url>
   <url>
     <loc>https://ash84.io/tags/응호/</loc>
@@ -5302,7 +5306,7 @@
   </url>
   <url>
     <loc>https://ash84.io/tags/축산물 등급 판정소/</loc>
-    <lastmod>2011-10-25</lastmod>
+    <lastmod>2026-01-17</lastmod>
   </url>
   <url>
     <loc>https://ash84.io/tags/출근/</loc>
@@ -5338,7 +5342,7 @@
   </url>
   <url>
     <loc>https://ash84.io/tags/트위터/</loc>
-    <lastmod>2012-09-20</lastmod>
+    <lastmod>2026-01-17</lastmod>
   </url>
   <url>
     <loc>https://ash84.io/tags/티스토리/</loc>
@@ -5390,11 +5394,11 @@
   </url>
   <url>
     <loc>https://ash84.io/tags/한글/</loc>
-    <lastmod>2011-11-24</lastmod>
+    <lastmod>2026-01-17</lastmod>
   </url>
   <url>
     <loc>https://ash84.io/tags/한우찾기/</loc>
-    <lastmod>2014-03-14</lastmod>
+    <lastmod>2026-01-17</lastmod>
   </url>
   <url>
     <loc>https://ash84.io/tags/함동/</loc>
