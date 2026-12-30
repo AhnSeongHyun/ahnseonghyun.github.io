@@ -1,7 +1,12 @@
 {
-  "generated_at": "2026-12-30T07:01:38+00:00",
-  "total_commits": 125,
+  "generated_at": "2026-12-30T07:14:21+00:00",
+  "total_commits": 128,
   "changelog": [
+    {
+      "hash": "28845d2e2",
+      "date": "2026-12-30",
+      "message": "♻️ refactor: 대소문자만 다른 태그 통일"
+    },
     {
       "hash": "97baa97ec",
       "date": "2026-12-30",
@@ -11,14 +16,92 @@
       "hash": "9dd6e5e86",
       "date": "2026-11-07",
       "message": "✨ feat: SEO 최적화 — RSS, llms.txt, git 기반 lastmod, Person 스키마, 태그 noindex, GA4 (#4)"
-    },
-    {
-      "hash": "41c7be520",
-      "date": "2026-09-03",
-      "message": "🐛 fix: 태그명 HTML 이스케이프, 빈 태그 제거, history 라벨 줄바꿈"
     }
   ],
   "posts": {
+    "awskrus-newyear-conf-2017": [
+      {
+        "hash": "28845d2e2",
+        "date": "2026-12-30",
+        "message": "♻️ refactor: 대소문자만 다른 태그 통일"
+      },
+      {
+        "hash": "053f8ec0f",
+        "date": "2026-01-17",
+        "message": "feat: consolidate tags for better SEO"
+      },
+      {
+        "hash": "a47c5498c",
+        "date": "2025-07-10",
+        "message": "feat: apply"
+      },
+      {
+        "hash": "22b373ac4",
+        "date": "2025-07-07",
+        "message": "feat: og"
+      },
+      {
+        "hash": "5fbb32480",
+        "date": "2025-07-06",
+        "message": "feat: build"
+      }
+    ],
+    "claude-code-on-iphone": [
+      {
+        "hash": "28845d2e2",
+        "date": "2026-12-30",
+        "message": "♻️ refactor: 대소문자만 다른 태그 통일"
+      },
+      {
+        "hash": "5e4899ea2",
+        "date": "2026-09-03",
+        "message": "♻️ refactor: 프론트매터 태그 정규화 (114편)"
+      },
+      {
+        "hash": "45979b8c3",
+        "date": "2026-02-04",
+        "message": "feat: update claude code on iphone"
+      }
+    ],
+    "continue-what-to-do": [
+      {
+        "hash": "28845d2e2",
+        "date": "2026-12-30",
+        "message": "♻️ refactor: 대소문자만 다른 태그 통일"
+      },
+      {
+        "hash": "9ee89855f",
+        "date": "2026-01-26",
+        "message": "feat: continue-option"
+      }
+    ],
+    "java-hashmap-ec-97-90--eb-8c-80-ed-95-9c--ec-a0-95-eb-a6-ac": [
+      {
+        "hash": "28845d2e2",
+        "date": "2026-12-30",
+        "message": "♻️ refactor: 대소문자만 다른 태그 통일"
+      },
+      {
+        "hash": "e0ddd184f",
+        "date": "2026-01-17",
+        "message": "feat: add SEO-friendly English tags to 2020 and earlier posts"
+      },
+      {
+        "hash": "a47c5498c",
+        "date": "2025-07-10",
+        "message": "feat: apply"
+      },
+      {
+        "hash": "22b373ac4",
+        "date": "2025-07-07",
+        "message": "feat: og"
+      },
+      {
+        "hash": "5fbb32480",
+        "date": "2025-07-06",
+        "message": "feat: build"
+      }
+    ],
     "2026-aws-reinvent-day1": [
       {
         "hash": "97baa97ec",
@@ -1506,18 +1589,6 @@
         "hash": "5fbb32480",
         "date": "2025-07-06",
         "message": "feat: build"
-      }
-    ],
-    "claude-code-on-iphone": [
-      {
-        "hash": "5e4899ea2",
-        "date": "2026-09-03",
-        "message": "♻️ refactor: 프론트매터 태그 정규화 (114편)"
-      },
-      {
-        "hash": "45979b8c3",
-        "date": "2026-02-04",
-        "message": "feat: update claude code on iphone"
       }
     ],
     "claude-mcp": [
@@ -3850,13 +3921,6 @@
         "hash": "eac7070b8",
         "date": "2026-02-01",
         "message": "feat: add claude-settings post and update solopreneur theme"
-      }
-    ],
-    "continue-what-to-do": [
-      {
-        "hash": "9ee89855f",
-        "date": "2026-01-26",
-        "message": "feat: continue-option"
       }
     ],
     "-ea-b3-a7--ec-a1-b8-ec-97-85": [
@@ -6631,28 +6695,6 @@
         "hash": "053f8ec0f",
         "date": "2026-01-17",
         "message": "feat: consolidate tags for better SEO"
-      },
-      {
-        "hash": "a47c5498c",
-        "date": "2025-07-10",
-        "message": "feat: apply"
-      },
-      {
-        "hash": "22b373ac4",
-        "date": "2025-07-07",
-        "message": "feat: og"
-      },
-      {
-        "hash": "5fbb32480",
-        "date": "2025-07-06",
-        "message": "feat: build"
-      }
-    ],
-    "java-hashmap-ec-97-90--eb-8c-80-ed-95-9c--ec-a0-95-eb-a6-ac": [
-      {
-        "hash": "e0ddd184f",
-        "date": "2026-01-17",
-        "message": "feat: add SEO-friendly English tags to 2020 and earlier posts"
       },
       {
         "hash": "a47c5498c",
@@ -10740,28 +10782,6 @@
       }
     ],
     "audio5-js-example": [
-      {
-        "hash": "053f8ec0f",
-        "date": "2026-01-17",
-        "message": "feat: consolidate tags for better SEO"
-      },
-      {
-        "hash": "a47c5498c",
-        "date": "2025-07-10",
-        "message": "feat: apply"
-      },
-      {
-        "hash": "22b373ac4",
-        "date": "2025-07-07",
-        "message": "feat: og"
-      },
-      {
-        "hash": "5fbb32480",
-        "date": "2025-07-06",
-        "message": "feat: build"
-      }
-    ],
-    "awskrus-newyear-conf-2017": [
       {
         "hash": "053f8ec0f",
         "date": "2026-01-17",
@@ -16504,6 +16524,23 @@
         "message": "feat: build"
       }
     ],
+    "review-重版出来": [
+      {
+        "hash": "a47c5498c",
+        "date": "2025-07-10",
+        "message": "feat: apply"
+      },
+      {
+        "hash": "22b373ac4",
+        "date": "2025-07-07",
+        "message": "feat: og"
+      },
+      {
+        "hash": "5fbb32480",
+        "date": "2025-07-06",
+        "message": "feat: build"
+      }
+    ],
     "shell--ec-89-98--ec-8a-a4-ed-81-ac-eb-a6-bd-ed-8a-b8--ed-94-84-eb-a1-ac-ed-94-84-ed-8a-b8--eb-b3-80-ea-b2-bd-ed-95-98-ea-b8-b0": [
       {
         "hash": "a47c5498c",
@@ -18810,6 +18847,18 @@
       }
     ],
     "xfile-5": [
+      {
+        "hash": "22b373ac4",
+        "date": "2025-07-07",
+        "message": "feat: og"
+      },
+      {
+        "hash": "5fbb32480",
+        "date": "2025-07-06",
+        "message": "feat: build"
+      }
+    ],
+    "초격차": [
       {
         "hash": "22b373ac4",
         "date": "2025-07-07",

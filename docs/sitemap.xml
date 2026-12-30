@@ -34,7 +34,7 @@
   </url>
   <url>
     <loc>https://ash84.io/2026/02/04/claude-code-on-iphone/</loc>
-    <lastmod>2026-02-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://ash84.io/2026/02/01/claude-settings/</loc>
@@ -46,7 +46,7 @@
   </url>
   <url>
     <loc>https://ash84.io/2026/01/26/continue-what-to-do/</loc>
-    <lastmod>2026-01-26</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://ash84.io/2026/01/10/postman-scripts/</loc>
@@ -730,7 +730,7 @@
   </url>
   <url>
     <loc>https://ash84.io/2017/02/05/awskrus-newyear-conf-2017/</loc>
-    <lastmod>2017-02-05</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://ash84.io/2016/12/20/tech-links-3-2016-12-28/</loc>
@@ -2062,7 +2062,7 @@
   </url>
   <url>
     <loc>https://ash84.io/2012/11/26/java-hashmap-ec-97-90--eb-8c-80-ed-95-9c--ec-a0-95-eb-a6-ac/</loc>
-    <lastmod>2012-11-26</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://ash84.io/2012/11/25/github-1--ec-a0-80-ec-9e-a5-ec-86-8c--eb-a7-8c-eb-93-a4-ea-b3-a0--ec-86-8c-ec-8a-a4-ec-98-ac-eb-a6-ac-ea-b8-b0/</loc>
@@ -3921,6 +3921,10 @@
     <lastmod>2026-12-30</lastmod>
   </url>
   <url>
+    <loc>https://ash84.io/tags/AWS re-invent/</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
     <loc>https://ash84.io/tags/Android/</loc>
     <lastmod>2010-01-06</lastmod>
   </url>
@@ -4054,7 +4058,7 @@
   </url>
   <url>
     <loc>https://ash84.io/tags/HashMap/</loc>
-    <lastmod>2013-01-07</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://ash84.io/tags/HashSet/</loc>
@@ -4062,7 +4066,7 @@
   </url>
   <url>
     <loc>https://ash84.io/tags/Hashtable/</loc>
-    <lastmod>2012-12-27</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://ash84.io/tags/Healcare Service/</loc>
@@ -4106,7 +4110,7 @@
   </url>
   <url>
     <loc>https://ash84.io/tags/Java/</loc>
-    <lastmod>2019-11-05</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://ash84.io/tags/JavaScript/</loc>
@@ -4234,7 +4238,7 @@
   </url>
   <url>
     <loc>https://ash84.io/tags/Performance/</loc>
-    <lastmod>2020-02-14</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://ash84.io/tags/Python/</loc>
@@ -4374,7 +4378,7 @@
   </url>
   <url>
     <loc>https://ash84.io/tags/ai/</loc>
-    <lastmod>2026-11-07</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://ash84.io/tags/aix/</loc>
@@ -4438,7 +4442,7 @@
   </url>
   <url>
     <loc>https://ash84.io/tags/career/</loc>
-    <lastmod>2026-01-26</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://ash84.io/tags/centos/</loc>
@@ -4450,11 +4454,11 @@
   </url>
   <url>
     <loc>https://ash84.io/tags/claude/</loc>
-    <lastmod>2026-02-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://ash84.io/tags/claude code/</loc>
-    <lastmod>2026-07-11</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://ash84.io/tags/clean-code/</loc>
@@ -4470,11 +4474,11 @@
   </url>
   <url>
     <loc>https://ash84.io/tags/conf/</loc>
-    <lastmod>2017-04-17</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://ash84.io/tags/conference/</loc>
-    <lastmod>2026-01-17</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://ash84.io/tags/css/</loc>
@@ -4482,7 +4486,7 @@
   </url>
   <url>
     <loc>https://ash84.io/tags/cto/</loc>
-    <lastmod>2023-12-30</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://ash84.io/tags/data/</loc>
@@ -4506,7 +4510,7 @@
   </url>
   <url>
     <loc>https://ash84.io/tags/dev/</loc>
-    <lastmod>2026-01-17</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://ash84.io/tags/dev-meetup.github.io/</loc>
@@ -4518,7 +4522,7 @@
   </url>
   <url>
     <loc>https://ash84.io/tags/developer/</loc>
-    <lastmod>2026-06-02</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://ash84.io/tags/emocon f-w 2015/</loc>
@@ -4714,7 +4718,7 @@
   </url>
   <url>
     <loc>https://ash84.io/tags/mcp/</loc>
-    <lastmod>2026-02-04</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://ash84.io/tags/medical-informatics/</loc>

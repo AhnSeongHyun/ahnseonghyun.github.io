@@ -5,7 +5,7 @@
     <link>https://ash84.io/</link>
     <description>Software Engineering, Product Management, Leadership, and Life</description>
     <language>ko</language>
-    <lastBuildDate>Wed, 30 Dec 2026 07:01:39 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 07:14:22 +0000</lastBuildDate>
     <atom:link href="https://ash84.io/rss.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>2026 AWS re:invent 관람기-DAY1</title>
@@ -428,7 +428,7 @@ openclaw와 비슷한 별도의 툴을 만들어서 <br>
       <category>claude</category>
       <category>mcp</category>
       <category>claude code</category>
-      <category>AI</category>
+      <category>ai</category>
       <category>클로드 코드</category>
       <content:encoded><![CDATA[<p>Claude Code에 중독이 되어 버렸다. 창조의 도파민 같은 느낌인데, 거의 유잏하게 클로드 코드를 하루에 안 쓰는 시간이 자는 시간과 지하철에서 이동하는 시간이다. 자는 시간에 활용할 수 있는 방법은 다음 글에서 진행할 예정이고 지하철에서 이동중에 할 수 있는 방법을 찾아서 공유한다. </p>
 <p>일단 모바일을 해야한ㄴ다고 생각한 이유가, 앉아서 맥북을 켤 수 없기 때문인데 그래서 생각한 방법이 아이콘 터미널 앱 -&gt; Tailscale -&gt; 맥북 클로드 코드 실행 이런 순서이다.</p>
@@ -578,7 +578,7 @@ openclaw와 비슷한 별도의 툴을 만들어서 <br>
       <description>career --continue</description>
       <category>career</category>
       <category>developer</category>
-      <category>CTO</category>
+      <category>cto</category>
       <category>Leadership</category>
       <content:encoded><![CDATA[<p>어떻게 하면 오랫동안 한 회사에서 일을 계속 할 수 있을까? 하는 생각들이 요즘 많이 들고 있다. CTO, Head of tech 같은 리딩 역할을 하면서 많은 엔지니어 리드들을 만나왔지만 생각보다 그들은 오래 가지를 못했다.(오래다니는게 만능도 아니다.) 사실 나도 그동안 다른 리더분들을 인터뷰/커피챗을 하면서도 기술이나 생각, 매니저 스킬적인 인사이트를 많이 얻으려고 해왔지, 사실 회사에서 오랫동안 어떻게 다닐지는 그동안 고민하거나 물어보지 않았다. </p>
 <p>사실 경력사다리상에서 어떤 스탯을 찍는다는 느낌이 강했다. 레벨적인 부분, 직책적인 부분, 그것을 지나서는 내가 원하는 기술 스택적인 부분 그 안에서 할 수 있는것도 할 수 없는것들이 공존하고 타협할 수 밖에 없는 것들이 공존한다. </p>
