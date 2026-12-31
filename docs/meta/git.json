@@ -1,7 +1,12 @@
 {
-  "generated_at": "2026-12-31T06:53:33+00:00",
-  "total_commits": 130,
+  "generated_at": "2026-12-31T07:04:19+00:00",
+  "total_commits": 133,
   "changelog": [
+    {
+      "hash": "bdbda2e72",
+      "date": "2026-12-31",
+      "message": "🔧 chore: .DS_Store와 원본 사진 폴더를 추적에서 제외"
+    },
     {
       "hash": "be3b4afac",
       "date": "2026-12-31",
@@ -11,11 +16,6 @@
       "hash": "28845d2e2",
       "date": "2026-12-30",
       "message": "♻️ refactor: 대소문자만 다른 태그 통일"
-    },
-    {
-      "hash": "97baa97ec",
-      "date": "2026-12-30",
-      "message": "📝 docs: 2026 AWS re:invent 관람기 DAY1 추가"
     }
   ],
   "posts": {
