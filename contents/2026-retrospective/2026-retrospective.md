@@ -2,7 +2,7 @@
 title: '2026 회고'
 author: 'ash84'
 pub_date: '2026-12-31'
-description: 'AI와 일, 건강, 여행, 취미까지 두서없이 돌아본 2026년 회고'
+description: '2026년 하루 남은날 쓴 회고'
 featured_image:
 tags: ['essay', 'retrospective']
 ---
