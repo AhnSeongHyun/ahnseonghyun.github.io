@@ -10,8 +10,9 @@
 - GitHub: https://github.com/AhnSeongHyun/
 - LinkedIn: https://www.linkedin.com/in/seonghyun-ahn-9098a640/
 
-## 최근 글 (971편 중 50편)
+## 최근 글 (972편 중 50편)
 
+- [2026 회고](https://ash84.io/2026/12/31/2026-retrospective/) (2026-12-31): AI와 일, 건강, 여행, 취미까지 두서없이 돌아본 2026년 회고
 - [2026 AWS re:invent 관람기-DAY1](https://ash84.io/2026/12/25/2026-aws-reinvent-day1/) (2026-12-25): AWS re:Invent 2026 참관기 1일차. 라스베가스 도착부터 SWAG 수령, 한국인의 밤까지
 - [영화 오디세이 - 그리스판 레버넌트](https://ash84.io/2026/08/08/movie-odyssey/) (2026-08-08): 크리스토퍼 놀란 감독의 <오디세이>를 IMAX로 보고 남긴 감상. 좋았던 연출과 아쉬웠던 부분들
 - [호프와 스파이더맨 브랜드 뉴 데이](https://ash84.io/2026/08/02/hope-and-spiderman/) (2026-08-02): 호프와 스파이더맨: 브랜드 뉴 데이 두 편을 보고 느낀 점
@@ -61,7 +62,6 @@
 - [피그인더가든 메뉴 취향찾기(draft)](https://ash84.io/2023/05/16/pig-in-the-garden-menus/) (2023-05-16): '개인적으로 샐러드를 좋아하는데, 회사 근처에 피그인더가든이라는 샐러드 맛집이 있어서 가봤다. 여러가지 메뉴가 있겠지만 그 전까지는 파워볼샐러드만 먹었는데 이제 한개씩 다 먹어보면서 취향을 찾아보려고 한다. 이 글에서는 먹어보는대로 덧붙이는 방식(append)으로 메뉴별로 붙여나갈 예정이다.
 - [[책] 개발자로 살아남기](https://ash84.io/2023/04/29/book-survive-as-a-developer/) (2023-04-29): 이 책을 다 처음부터 끝까지 다 읽지는 못했고, 읽었던 부분에서 기억에 남는 부분을 발췌해서 사견을 기록한다. 테크니컬 리드
 - [2023 1분기 회고](https://ash84.io/2023/04/23/retrospective-2023-1-quarter/) (2023-04-23): '매년 연말회고를 했었는데 시간이 참 빠르게 가는것 같아서 분기별 회고를 올해부터는 해보려고 한다. 지극히 개인적인 내용들일것
-- [퇴사의 과정에 지켜야 하는 것들](https://ash84.io/2023/03/11/things-to-keep-in-mind-about-the-exit-process/) (2023-03-11): '퇴사들을 보면서 나도 많이 퇴사를 해봤기에 여러가지 생각들이 든다. 몇가지 내가 퇴사를 할때의 원칙들을 적어본다.
 
 ## 주요 태그 (상위 20)
 
@@ -69,7 +69,7 @@
 - [Python](https://ash84.io/tags/Python/): 152편
 - [iOS](https://ash84.io/tags/iOS/): 97편
 - [Java](https://ash84.io/tags/Java/): 62편
-- [essay](https://ash84.io/tags/essay/): 53편
+- [essay](https://ash84.io/tags/essay/): 54편
 - [tutorial](https://ash84.io/tags/tutorial/): 52편
 - [안성현](https://ash84.io/tags/안성현/): 51편
 - [open-source](https://ash84.io/tags/open-source/): 50편

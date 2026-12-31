@@ -2,11 +2,15 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://ash84.io/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
   </url>
   <url>
     <loc>https://ash84.io/tags/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
+  </url>
+  <url>
+    <loc>https://ash84.io/2026/12/31/2026-retrospective/</loc>
+    <lastmod>2026-12-31</lastmod>
   </url>
   <url>
     <loc>https://ash84.io/2026/12/25/2026-aws-reinvent-day1/</loc>
@@ -4546,7 +4550,7 @@
   </url>
   <url>
     <loc>https://ash84.io/tags/essay/</loc>
-    <lastmod>2026-11-07</lastmod>
+    <lastmod>2026-12-31</lastmod>
   </url>
   <url>
     <loc>https://ash84.io/tags/euckr/</loc>
@@ -4834,7 +4838,7 @@
   </url>
   <url>
     <loc>https://ash84.io/tags/retrospective/</loc>
-    <lastmod>2025-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
   </url>
   <url>
     <loc>https://ash84.io/tags/rss/</loc>

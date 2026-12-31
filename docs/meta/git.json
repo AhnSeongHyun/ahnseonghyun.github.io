@@ -1,7 +1,12 @@
 {
-  "generated_at": "2026-12-30T07:14:21+00:00",
-  "total_commits": 128,
+  "generated_at": "2026-12-31T06:53:33+00:00",
+  "total_commits": 130,
   "changelog": [
+    {
+      "hash": "be3b4afac",
+      "date": "2026-12-31",
+      "message": "📝 docs: 2026 회고 추가"
+    },
     {
       "hash": "28845d2e2",
       "date": "2026-12-30",
@@ -11,14 +16,16 @@
       "hash": "97baa97ec",
       "date": "2026-12-30",
       "message": "📝 docs: 2026 AWS re:invent 관람기 DAY1 추가"
-    },
-    {
-      "hash": "9dd6e5e86",
-      "date": "2026-11-07",
-      "message": "✨ feat: SEO 최적화 — RSS, llms.txt, git 기반 lastmod, Person 스키마, 태그 noindex, GA4 (#4)"
     }
   ],
   "posts": {
+    "2026-retrospective": [
+      {
+        "hash": "be3b4afac",
+        "date": "2026-12-31",
+        "message": "📝 docs: 2026 회고 추가"
+      }
+    ],
     "awskrus-newyear-conf-2017": [
       {
         "hash": "28845d2e2",
@@ -16524,23 +16531,6 @@
         "message": "feat: build"
       }
     ],
-    "review-重版出来": [
-      {
-        "hash": "a47c5498c",
-        "date": "2025-07-10",
-        "message": "feat: apply"
-      },
-      {
-        "hash": "22b373ac4",
-        "date": "2025-07-07",
-        "message": "feat: og"
-      },
-      {
-        "hash": "5fbb32480",
-        "date": "2025-07-06",
-        "message": "feat: build"
-      }
-    ],
     "shell--ec-89-98--ec-8a-a4-ed-81-ac-eb-a6-bd-ed-8a-b8--ed-94-84-eb-a1-ac-ed-94-84-ed-8a-b8--eb-b3-80-ea-b2-bd-ed-95-98-ea-b8-b0": [
       {
         "hash": "a47c5498c",
@@ -18847,18 +18837,6 @@
       }
     ],
     "xfile-5": [
-      {
-        "hash": "22b373ac4",
-        "date": "2025-07-07",
-        "message": "feat: og"
-      },
-      {
-        "hash": "5fbb32480",
-        "date": "2025-07-06",
-        "message": "feat: build"
-      }
-    ],
-    "초격차": [
       {
         "hash": "22b373ac4",
         "date": "2025-07-07",
