@@ -1,7 +1,12 @@
 {
-  "generated_at": "2026-12-31T07:04:19+00:00",
-  "total_commits": 133,
+  "generated_at": "2026-12-31T07:07:32+00:00",
+  "total_commits": 135,
   "changelog": [
+    {
+      "hash": "d97e8cce7",
+      "date": "2026-12-31",
+      "message": "📝 docs: 2026 회고 설명 문구 수정"
+    },
     {
       "hash": "bdbda2e72",
       "date": "2026-12-31",
@@ -11,15 +16,15 @@
       "hash": "be3b4afac",
       "date": "2026-12-31",
       "message": "📝 docs: 2026 회고 추가"
-    },
-    {
-      "hash": "28845d2e2",
-      "date": "2026-12-30",
-      "message": "♻️ refactor: 대소문자만 다른 태그 통일"
     }
   ],
   "posts": {
     "2026-retrospective": [
+      {
+        "hash": "d97e8cce7",
+        "date": "2026-12-31",
+        "message": "📝 docs: 2026 회고 설명 문구 수정"
+      },
       {
         "hash": "be3b4afac",
         "date": "2026-12-31",
