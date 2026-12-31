@@ -8,3 +8,9 @@ wheels/
 
 # Virtual environments
 .venv
+
+# macOS metadata
+.DS_Store
+
+# Original photos (contain GPS EXIF)
+contents/2026-retrospective/2026-retrospective-assets/
