@@ -1,7 +1,12 @@
 {
-  "generated_at": "2027-01-02T10:44:21+00:00",
-  "total_commits": 148,
+  "generated_at": "2027-01-02T10:52:42+00:00",
+  "total_commits": 150,
   "changelog": [
+    {
+      "hash": "20b7b4f63",
+      "date": "2027-01-02",
+      "message": "📝 docs: AWS re:Invent 2026 2일차 오타 수정"
+    },
     {
       "hash": "a3b896afc",
       "date": "2027-01-02",
@@ -11,15 +16,15 @@
       "hash": "3ca6ced48",
       "date": "2027-01-02",
       "message": "📝 docs: AWS re:Invent 2026 2일차 문단 정리"
-    },
-    {
-      "hash": "e3eb7789d",
-      "date": "2027-01-02",
-      "message": "📝 docs: AWS re:Invent 2026 2일차 제목과 소제목 정리"
     }
   ],
   "posts": {
     "2026-aws-reinvent-day2": [
+      {
+        "hash": "20b7b4f63",
+        "date": "2027-01-02",
+        "message": "📝 docs: AWS re:Invent 2026 2일차 오타 수정"
+      },
       {
         "hash": "a3b896afc",
         "date": "2027-01-02",
