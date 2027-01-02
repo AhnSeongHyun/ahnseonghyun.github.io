@@ -5,7 +5,7 @@
     <link>https://ash84.io/</link>
     <description>Software Engineering, Product Management, Leadership, and Life</description>
     <language>ko</language>
-    <lastBuildDate>Sat, 02 Jan 2027 10:57:31 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 11:02:53 +0000</lastBuildDate>
     <atom:link href="https://ash84.io/rss.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>2026 AWS re:Invent Day 2. 본격적인 세션과 Developer Keynote</title>
@@ -14,8 +14,7 @@
       <pubDate>Sat, 02 Jan 2027 09:00:00 +0000</pubDate>
       <description>AWS re:Invent 2026 참관기 2일차</description>
       <category>AWS</category>
-      <category>re:Invent</category>
-      <category>2026</category>
+      <category>AWS re:Invent</category>
       <content:encoded><![CDATA[<p>둘째 날부터 본격적으로 세션에 참석하고 엑스포를 돌아다니기 시작했습니다.<br>
 전날 너무 고생한 탓에 아침에 우버를 적극적으로 이용하기로 했습니다.</p>
 <p><img alt="" src="https://ash84.io/2027/01/02/2026-aws-reinvent-day2/parmmgm1.jpg"></p>
@@ -150,13 +149,13 @@ MGM Grand를 거쳐 Park MGM으로 돌아왔습니다.</p>
 <p>2027년은 많은것들이 기대가 된다. AI가 어떻게 세상을 바꿀지는 이제는 뭐 26년을 겪어서 그렇게 두렵거나 기대되진 않고, 오히려 그 안에서 내가 어떻게 중심을 잡고 나 답게 살아갈수 있을까를 기대하게 된다. </p>]]></content:encoded>
     </item>
     <item>
-      <title>2026 AWS re:invent 관람기-DAY1</title>
+      <title>2026 AWS re:Invent Day 1. 라스베가스 도착과 다사다난했던 첫날</title>
       <link>https://ash84.io/2026/12/25/2026-aws-reinvent-day1/</link>
       <guid isPermaLink="true">https://ash84.io/2026/12/25/2026-aws-reinvent-day1/</guid>
       <pubDate>Fri, 25 Dec 2026 09:00:00 +0000</pubDate>
       <description>AWS re:Invent 2026 참관기 1일차. 라스베가스 도착부터 SWAG 수령, 한국인의 밤까지</description>
       <category>AWS</category>
-      <category>AWS re:invent</category>
+      <category>AWS re:Invent</category>
       <content:encoded><![CDATA[<p><strong>AWS re:Invent 2026, 라스베가스를 다녀오다</strong></p>
 <p>이번에 메가존의 지원을 받아 미국 라스베가스에서 열리는 AWS re:Invent 2026에 다녀왔습니다.원래는 두 명이서 가기로 했었는데, 어쩌다 보니 혼자 가게 되었습니다. 처음에는 혼자 가는 게 오히려 좋았던 것 같은데, 막상 며칠 지내다 보니 조금 외롭기도 하더군요. 결론은 함께 가는 것을 추천합니다. </p>
 <p>이번 글에서는 기술적인 세션에 대한 깊은 이야기보다는 리인벤트에 다녀오면서 개인적으로 경험하고 느꼈던 것들을 일자별로 정리해 보려고 합니다.</p>
@@ -176,7 +175,7 @@ MGM Grand를 거쳐 Park MGM으로 돌아왔습니다.</p>
 하지만 1시간 30분 정도 가는 동안 거의 잠만 잤던 것 같네요</p>
 <p><img alt="Datadog 등 IT 기업 광고가 걸린 라스베가스 공항 수하물 찾는 곳" src="https://ash84.io/2026/12/25/2026-aws-reinvent-day1/5BB5A734-019B-4497-B29F-81A34351F8C8.jpeg"></p>
 <p>일단 라스베가스 공항에 도착하니 도박의 도시라는 건 뭐 익히 알고 있었지만 슬롯머신들에 한 번 놀라고(참고로 라스베가스는 개인적으로 3번째 방문)</p>
-<p>그다음은 짐 찾는 곳에서부터 AWS re:invent에 나오는 Datadog 등 다양한 회사들의 광고 배너들을 보니 실감이 나기 시작했습니다. 그리고 그 공항에서 바로 AWS에서 목걸이를 받을 수 있는데 이만큼 중요하고 큰 행사구나 하는 생각이 들었습니다.</p>
+<p>그다음은 짐 찾는 곳에서부터 AWS re:Invent에 나오는 Datadog 등 다양한 회사들의 광고 배너들을 보니 실감이 나기 시작했습니다. 그리고 그 공항에서 바로 AWS에서 목걸이를 받을 수 있는데 이만큼 중요하고 큰 행사구나 하는 생각이 들었습니다.</p>
 <p><img alt="라스베가스 공항에 마련된 AWS re:Invent 배지 수령 부스" src="https://ash84.io/2026/12/25/2026-aws-reinvent-day1/9C254B6F-BDC3-4350-865E-9E6D631CEA14.jpeg"></p>
 <p>라스베가스에 도착하니 함께 이동하는 분들 대부분이 리인벤트에 참석하는 한국 분들이어서 따라가기만 하니 별다른 어려움 없이 버스를 타고 호텔로 이동할 수 있었습니다.</p>
 <p>그리고 라스베가스에 도착해서 눈에 들어온 것 중 하나가 구글의 자율주행 택시 <strong>웨이모(WAYMO)</strong>였습니다.</p>
@@ -184,7 +183,7 @@ MGM Grand를 거쳐 Park MGM으로 돌아왔습니다.</p>
 <p>직접 탑승해 보지는 못했지만, 사람들이 실제로 타고 내리는 모습을 볼 수 있었습니다.</p>
 <p>라스베가스라는 도시 자체가 생각보다 미래도시 같은 느낌은 아니었는데, 그 안에서 혼자 유독 미래지향적인 디자인을 가진 웨이모가 돌아다니는 모습이 굉장히 이질적이었습니다.</p>
 <h2>Park MGM - 벨라지오 트램</h2>
-<p>이번 AWS re:invent 출장에서 묵게 된 호텔은 Park MGM이었습니다.</p>
+<p>이번 AWS re:Invent 출장에서 묵게 된 호텔은 Park MGM이었습니다.</p>
 <p>호텔에 도착한 시간이 오후 1시 반에서 2시 정도였는데, 단체 체크인이 오후 6시라고 해서 일단 캐리어를 맡기고 주변을 돌아다니기로 했습니다.</p>
 <p><img alt="고가 선로를 달리는 아리아 익스프레스 트램" src="https://ash84.io/2026/12/25/2026-aws-reinvent-day1/2F1D7884-4CDC-4235-B2C7-507C856950D4.jpeg"></p>
 <p>Park MGM에서는 트램을 이용해 아리아와 벨라지오 호텔 쪽으로 이동할 수 있었습니다.</p>
@@ -222,7 +221,7 @@ MGM Grand를 거쳐 Park MGM으로 돌아왔습니다.</p>
 <p>밥을 먹고 약을 먹고 파스를 붙이니, 괜찮아졌다기보다는 일단 한숨 돌릴 수 있었습니다.</p>
 <p>사실 이쯤에서 호텔로 돌아가서 쉬었어야 했습니다.</p>
 <p>그런데 거리를 지나다니다 보니</p>
-<p>지나가는 사람들이 하나둘씩 AWS re:invent 패딩 재킷을 입고 검은색 에코백을 들고 다니는 게 보였습니다.<br>
+<p>지나가는 사람들이 하나둘씩 AWS re:Invent 패딩 재킷을 입고 검은색 에코백을 들고 다니는 게 보였습니다.<br>
 찾아보니 리인벤트에서 제공하는 SWAG였습니다.</p>
 <p>결국 그걸 받겠다고 아픈 발을 이끌고 다시 움직이기 시작했습니다. </p>
 <p><img alt="해 질 무렵 건물 너머로 보이는 라스베가스 스피어" src="https://ash84.io/2026/12/25/2026-aws-reinvent-day1/07F97B52-DC78-4BC7-AA81-DD075C4C36DE_1_105_c.jpg"></p>

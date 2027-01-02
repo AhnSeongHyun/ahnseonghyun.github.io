@@ -1,7 +1,12 @@
 {
-  "generated_at": "2027-01-02T10:57:30+00:00",
-  "total_commits": 152,
+  "generated_at": "2027-01-02T11:02:52+00:00",
+  "total_commits": 154,
   "changelog": [
+    {
+      "hash": "335c67651",
+      "date": "2027-01-02",
+      "message": "📝 docs: AWS re:Invent 2026 글 제목 형식과 re:Invent 표기 통일"
+    },
     {
       "hash": "c39a25a98",
       "date": "2027-01-02",
@@ -11,15 +16,27 @@
       "hash": "20b7b4f63",
       "date": "2027-01-02",
       "message": "📝 docs: AWS re:Invent 2026 2일차 오타 수정"
-    },
-    {
-      "hash": "a3b896afc",
-      "date": "2027-01-02",
-      "message": "📝 docs: AWS re:Invent 2026 2일차에 키노트 대기 영상과 저녁 식사 추가"
     }
   ],
   "posts": {
+    "2026-aws-reinvent-day1": [
+      {
+        "hash": "335c67651",
+        "date": "2027-01-02",
+        "message": "📝 docs: AWS re:Invent 2026 글 제목 형식과 re:Invent 표기 통일"
+      },
+      {
+        "hash": "97baa97ec",
+        "date": "2026-12-30",
+        "message": "📝 docs: 2026 AWS re:invent 관람기 DAY1 추가"
+      }
+    ],
     "2026-aws-reinvent-day2": [
+      {
+        "hash": "335c67651",
+        "date": "2027-01-02",
+        "message": "📝 docs: AWS re:Invent 2026 글 제목 형식과 re:Invent 표기 통일"
+      },
       {
         "hash": "c39a25a98",
         "date": "2027-01-02",
@@ -49,6 +66,38 @@
         "hash": "3df73a551",
         "date": "2027-01-02",
         "message": "📝 docs: AWS re:Invent 2026 2일차 글 추가, 10x-rule 오타 수정"
+      }
+    ],
+    "awskrus-newyear-conf-2017": [
+      {
+        "hash": "335c67651",
+        "date": "2027-01-02",
+        "message": "📝 docs: AWS re:Invent 2026 글 제목 형식과 re:Invent 표기 통일"
+      },
+      {
+        "hash": "28845d2e2",
+        "date": "2026-12-30",
+        "message": "♻️ refactor: 대소문자만 다른 태그 통일"
+      },
+      {
+        "hash": "053f8ec0f",
+        "date": "2026-01-17",
+        "message": "feat: consolidate tags for better SEO"
+      },
+      {
+        "hash": "a47c5498c",
+        "date": "2025-07-10",
+        "message": "feat: apply"
+      },
+      {
+        "hash": "22b373ac4",
+        "date": "2025-07-07",
+        "message": "feat: og"
+      },
+      {
+        "hash": "5fbb32480",
+        "date": "2025-07-06",
+        "message": "feat: build"
       }
     ],
     "10x-rule": [
@@ -83,33 +132,6 @@
         "hash": "be3b4afac",
         "date": "2026-12-31",
         "message": "📝 docs: 2026 회고 추가"
-      }
-    ],
-    "awskrus-newyear-conf-2017": [
-      {
-        "hash": "28845d2e2",
-        "date": "2026-12-30",
-        "message": "♻️ refactor: 대소문자만 다른 태그 통일"
-      },
-      {
-        "hash": "053f8ec0f",
-        "date": "2026-01-17",
-        "message": "feat: consolidate tags for better SEO"
-      },
-      {
-        "hash": "a47c5498c",
-        "date": "2025-07-10",
-        "message": "feat: apply"
-      },
-      {
-        "hash": "22b373ac4",
-        "date": "2025-07-07",
-        "message": "feat: og"
-      },
-      {
-        "hash": "5fbb32480",
-        "date": "2025-07-06",
-        "message": "feat: build"
       }
     ],
     "claude-code-on-iphone": [
@@ -166,13 +188,6 @@
         "hash": "5fbb32480",
         "date": "2025-07-06",
         "message": "feat: build"
-      }
-    ],
-    "2026-aws-reinvent-day1": [
-      {
-        "hash": "97baa97ec",
-        "date": "2026-12-30",
-        "message": "📝 docs: 2026 AWS re:invent 관람기 DAY1 추가"
       }
     ],
     "divide-and-conquer-in-real-life": [
