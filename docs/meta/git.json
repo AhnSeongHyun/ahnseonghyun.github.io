@@ -1,7 +1,12 @@
 {
-  "generated_at": "2027-01-02T09:53:11+00:00",
-  "total_commits": 142,
+  "generated_at": "2027-01-02T10:02:26+00:00",
+  "total_commits": 144,
   "changelog": [
+    {
+      "hash": "e3eb7789d",
+      "date": "2027-01-02",
+      "message": "📝 docs: AWS re:Invent 2026 2일차 제목과 소제목 정리"
+    },
     {
       "hash": "3df73a551",
       "date": "2027-01-02",
@@ -11,14 +16,21 @@
       "hash": "d97e8cce7",
       "date": "2026-12-31",
       "message": "📝 docs: 2026 회고 설명 문구 수정"
-    },
-    {
-      "hash": "bdbda2e72",
-      "date": "2026-12-31",
-      "message": "🔧 chore: .DS_Store와 원본 사진 폴더를 추적에서 제외"
     }
   ],
   "posts": {
+    "2026-aws-reinvent-day2": [
+      {
+        "hash": "e3eb7789d",
+        "date": "2027-01-02",
+        "message": "📝 docs: AWS re:Invent 2026 2일차 제목과 소제목 정리"
+      },
+      {
+        "hash": "3df73a551",
+        "date": "2027-01-02",
+        "message": "📝 docs: AWS re:Invent 2026 2일차 글 추가, 10x-rule 오타 수정"
+      }
+    ],
     "10x-rule": [
       {
         "hash": "3df73a551",
@@ -39,13 +51,6 @@
         "hash": "5fbb32480",
         "date": "2025-07-06",
         "message": "feat: build"
-      }
-    ],
-    "2026-aws-reinvent-day2": [
-      {
-        "hash": "3df73a551",
-        "date": "2027-01-02",
-        "message": "📝 docs: AWS re:Invent 2026 2일차 글 추가, 10x-rule 오타 수정"
       }
     ],
     "2026-retrospective": [
