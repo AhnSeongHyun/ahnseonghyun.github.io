@@ -1,0 +1,18 @@
+{#- Absolute URL of the share image: featured_image, else the first image in the body.
+    Body src values are already HTML-escaped by markdown. http:// images are skipped: most are dead ash84.net links. -#}
+{%- set base = 'https://ash84.io/' ~ url_path ~ '/' -%}
+{%- if post.featured_image -%}
+{{ '' if post.featured_image.startswith('http') else base }}{{ post.featured_image | e }}
+{%- elif '<img' in post.html -%}
+{%- set tag = post.html.split('<img', 1)[1].split('>', 1)[0] -%}
+{%- if ' src="' in tag -%}
+{%- set src = tag.split(' src="', 1)[1].split('"', 1)[0] | replace(' ', '%20') -%}
+{%- if src.startswith('https://') -%}
+{{ src }}
+{%- elif src.startswith('/') and not src.startswith('//') -%}
+https://ash84.io{{ src }}
+{%- elif src and ':' not in src and not src.startswith('//') -%}
+{{ base }}{{ src }}
+{%- endif -%}
+{%- endif -%}
+{%- endif -%}

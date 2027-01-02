@@ -73,6 +73,7 @@ Runtime (ledger.js): theme toggle (`t`, stored in localStorage as `theme`), sear
 - Escape everything that comes from frontmatter with `| e` (title, description, tag names, image paths). Tag names once contained `&lt;b&gt;`; unescaped output turned the whole tags page bold.
 - Asset links carry `?v={% include 'build/asset-version.html' %}`. Keep it on any new CSS/JS link.
 - Shared markup lives in `themes/ledger/partials/` (head-common, header, links, search, theme-button). Include with the repo-root path, e.g. `{% include 'themes/ledger/partials/header.html' %}`. `{% set nav = 'writing' %}` before the header include marks the active `--flag`.
+- Share image (`og:image`, `twitter:image`, JSON-LD) comes from `partials/og-image.html`: `featured_image`, else the first body image (`http://` ones are skipped). `featured_image` is also drawn at the top of the post, so leave it empty when the same photo is in the body.
 - Anything derived from git or neighbouring posts is not available to zvc: generate JSON in `scripts/` and render at runtime in `assets/js/ledger.js`. Sections stay `hidden` until data arrives.
 - `generate_tags.py` renders tag templates with its own Jinja env: the `clean` filter is not there. Use Jinja builtins only.
 
