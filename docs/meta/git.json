@@ -1,7 +1,12 @@
 {
-  "generated_at": "2027-01-02T03:38:44+00:00",
-  "total_commits": 139,
+  "generated_at": "2027-01-02T09:53:11+00:00",
+  "total_commits": 142,
   "changelog": [
+    {
+      "hash": "3df73a551",
+      "date": "2027-01-02",
+      "message": "📝 docs: AWS re:Invent 2026 2일차 글 추가, 10x-rule 오타 수정"
+    },
     {
       "hash": "d97e8cce7",
       "date": "2026-12-31",
@@ -11,14 +16,38 @@
       "hash": "bdbda2e72",
       "date": "2026-12-31",
       "message": "🔧 chore: .DS_Store와 원본 사진 폴더를 추적에서 제외"
-    },
-    {
-      "hash": "be3b4afac",
-      "date": "2026-12-31",
-      "message": "📝 docs: 2026 회고 추가"
     }
   ],
   "posts": {
+    "10x-rule": [
+      {
+        "hash": "3df73a551",
+        "date": "2027-01-02",
+        "message": "📝 docs: AWS re:Invent 2026 2일차 글 추가, 10x-rule 오타 수정"
+      },
+      {
+        "hash": "a47c5498c",
+        "date": "2025-07-10",
+        "message": "feat: apply"
+      },
+      {
+        "hash": "22b373ac4",
+        "date": "2025-07-07",
+        "message": "feat: og"
+      },
+      {
+        "hash": "5fbb32480",
+        "date": "2025-07-06",
+        "message": "feat: build"
+      }
+    ],
+    "2026-aws-reinvent-day2": [
+      {
+        "hash": "3df73a551",
+        "date": "2027-01-02",
+        "message": "📝 docs: AWS re:Invent 2026 2일차 글 추가, 10x-rule 오타 수정"
+      }
+    ],
     "2026-retrospective": [
       {
         "hash": "d97e8cce7",
@@ -14974,23 +15003,6 @@
       }
     ],
     "-ed-8e-98-ec-9d-b4-ec-8a-a4-eb-b6-81--eb-8b-b4-eb-b2-bc-eb-9d-bd-ec-9d-80--eb-a7-81-ed-81-ac--ec-9a-94-ec-95-bd-ec-9d-84--ec-96-b4-eb-96-bb-ea-b2-8c--": [
-      {
-        "hash": "a47c5498c",
-        "date": "2025-07-10",
-        "message": "feat: apply"
-      },
-      {
-        "hash": "22b373ac4",
-        "date": "2025-07-07",
-        "message": "feat: og"
-      },
-      {
-        "hash": "5fbb32480",
-        "date": "2025-07-06",
-        "message": "feat: build"
-      }
-    ],
-    "10x-rule": [
       {
         "hash": "a47c5498c",
         "date": "2025-07-10",
