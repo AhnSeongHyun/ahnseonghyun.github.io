@@ -1,5 +1,6 @@
 {#- Absolute URL of the share image: featured_image, else the first image in the body.
-    Body src values are already HTML-escaped by markdown. http:// images are skipped: most are dead ash84.net links. -#}
+    Body src values are already HTML-escaped by markdown. http:// images are skipped: most are dead ash84.net links.
+    A YouTube video (turned into a player by scripts/render_youtube.py) is shared by its thumbnail. -#}
 {%- set base = 'https://ash84.io/' ~ url_path ~ '/' -%}
 {%- if post.featured_image -%}
 {{ '' if post.featured_image.startswith('http') else base }}{{ post.featured_image | e }}
@@ -7,7 +8,22 @@
 {%- set tag = post.html.split('<img', 1)[1].split('>', 1)[0] -%}
 {%- if ' src="' in tag -%}
 {%- set src = tag.split(' src="', 1)[1].split('"', 1)[0] | replace(' ', '%20') -%}
-{%- if src.startswith('https://') -%}
+{%- set address = src.split('://', 1)[1] if src.startswith(('https://', 'http://')) else '' -%}
+{%- set host = address.split('/', 1)[0] | lower -%}
+{%- if host in ['youtu.be', 'youtube.com', 'www.youtube.com', 'm.youtube.com', 'youtube-nocookie.com', 'www.youtube-nocookie.com'] -%}
+{%- set path = address.split('?', 1)[0].split('/')[1:] | select | list -%}
+{%- set query = '&amp;' ~ (address.split('?', 1)[1] if '?' in address else '') -%}
+{%- if host == 'youtu.be' -%}
+{%- set video_id = path | first -%}
+{%- elif path == ['watch'] and '&amp;v=' in query -%}
+{%- set video_id = query.split('&amp;v=', 1)[1].split('&amp;', 1)[0] -%}
+{%- elif path | length == 2 and path[0] in ['embed', 'shorts', 'live'] -%}
+{%- set video_id = path[1] -%}
+{%- endif -%}
+{%- if video_id and video_id | length == 11 and video_id | urlencode == video_id -%}
+https://i.ytimg.com/vi/{{ video_id }}/hqdefault.jpg
+{%- endif -%}
+{%- elif src.startswith('https://') -%}
 {{ src }}
 {%- elif src.startswith('/') and not src.startswith('//') -%}
 https://ash84.io{{ src }}

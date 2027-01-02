@@ -1,5 +1,6 @@
 from pathlib import Path
 
+import markdown
 import pytest
 from jinja2 import Environment, FileSystemLoader
 
@@ -43,3 +44,44 @@ def test_first_body_image_is_the_fallback(src, expected):
 @pytest.mark.parametrize("html", ["", "<p>no image</p>", "<img alt='x'>"])
 def test_no_usable_image_renders_nothing(html):
     assert render(html, None) == ""
+
+
+@pytest.mark.parametrize(
+    "url",
+    [
+        "https://www.youtube.com/watch?v=miCuzKluJqE",
+        "https://www.youtube.com/watch?app=desktop&v=miCuzKluJqE&t=90s",
+        "http://m.youtube.com/watch?v=miCuzKluJqE",
+        "https://youtu.be/miCuzKluJqE?t=90",
+        "https://www.youtube.com/embed/miCuzKluJqE",
+        "https://www.youtube.com/shorts/miCuzKluJqE?feature=share",
+        "https://www.youtube.com/live/miCuzKluJqE/",
+    ],
+)
+def test_youtube_video_uses_its_thumbnail(url):
+    html = markdown.markdown(f"![키노트|center]({url})")
+    assert render(html) == "https://i.ytimg.com/vi/miCuzKluJqE/hqdefault.jpg"
+
+
+@pytest.mark.parametrize(
+    "url",
+    [
+        "https://www.youtube.com/@LifeOfRiza",
+        "https://www.youtube.com/",
+        "https://youtu.be/",
+        "https://www.youtube.com/watch?v=short",
+        "https://youtu.be/abc%22def+12",
+    ],
+)
+def test_youtube_address_without_a_video_renders_nothing(url):
+    assert render(f'<img alt="" src="{url}" />') == ""
+
+
+def test_lookalike_host_is_an_ordinary_image():
+    url = "https://youtube.com.example/miCuzKluJqE"
+    assert render(f'<img alt="" src="{url}" />') == url
+
+
+def test_featured_image_wins_over_youtube_video():
+    html = '<img alt="" src="https://youtu.be/miCuzKluJqE" />'
+    assert render(html, "cover.jpg") == BASE + "cover.jpg"
