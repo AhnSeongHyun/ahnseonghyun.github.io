@@ -1,5 +1,5 @@
 ---
-title: 'Day 2. 본격적인 세션과 Developer Keynote'
+title: '2026 AWS re:Invent Day 2. 본격적인 세션과 Developer Keynote'
 author: 'ash84'
 pub_date: '2027-01-02'
 description: 'AWS re:Invent 2026 참관기 2일차'
@@ -58,7 +58,7 @@ Mastercard: Training a large transaction model
 ![](A38443AB-6434-4C0F-B0B4-A10338880E04_1_105_c.jpg)
 
 
-리인벤트에서 세션을 듣는 방법
+## 세션을 듣는 방법
 
 처음에는 욕심을 내서 세션 일정을 굉장히 빡빡하게 잡았습니다. 예약하지 못한 세션들은 Walk-up으로 입장했는데, 길게는 한 시간씩 기다려야 하는 경우도 있었습니다. 10분 정도 일찍 갔을 때는 이미 마감된 경우도 있었습니다. 
 
@@ -115,6 +115,8 @@ Agent 보안 등 모든 기능들이 AI를 넘어서 이제는 Agent를 향하�
 
 AI 에이전트라는 방향 자체에는 공감하면서도, 
 지금의 시장이 어떻게 정리될지 궁금해졌습니다.
+
+## Developer Keynote
 
 Developer Keynote가 저녁 7시에 있어서 미리 가서 대기하기 위해서 이동했습니다. 
 진짜 사람들이 많더라고요. 
