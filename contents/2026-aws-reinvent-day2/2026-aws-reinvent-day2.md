@@ -4,7 +4,7 @@ author: 'ash84'
 pub_date: '2027-01-02'
 description: 'AWS re:Invent 2026 참관기 2일차'
 featured_image: ''
-tags: [AWS, re:Invent, 2026]
+tags: ['AWS', 'AWS re:Invent']
 ---
 
 둘째 날부터 본격적으로 세션에 참석하고 엑스포를 돌아다니기 시작했습니다.
