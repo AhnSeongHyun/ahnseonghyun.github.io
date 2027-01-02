@@ -73,6 +73,18 @@
 .post-content ul, .post-content ol { padding-left: 1.3em; }
 .post-content li + li { margin-top: .4em; }
 .post-content img { display: block; margin: 1.6em auto; border-radius: 4px; }
+.post-content iframe { max-width: 100%; }
+.post-content .youtube-embed {
+  display: block;
+  width: 560px;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  margin: 1.6em auto;
+  border: 0;
+  border-radius: 4px;
+}
+.post-content .youtube-embed.align-left { margin-left: 0; }
+.post-content .youtube-embed.align-right { margin-right: 0; }
 .post-content hr { border: 0; border-top: 1px solid var(--line); margin: 2.4em 0; }
 .post-content code {
   font-size: .86em;
