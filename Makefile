@@ -8,10 +8,11 @@ PYTHON_TARGETS ?= scripts tests
 help: ## 사용 가능한 타겟
 	@grep -E '^[a-zA-Z_-]+:.*?## .*$$' $(MAKEFILE_LIST) | awk 'BEGIN {FS = ":.*?## "}; {printf "  %-10s %s\n", $$1, $$2}'
 
-build: ## 전체 빌드: modified + zvc + tags + git meta + post index + sitemap + rss + llms + robots + CNAME + ads.txt + pagefind
+build: ## 전체 빌드: modified + zvc + youtube + tags + git meta + post index + sitemap + rss + llms + robots + CNAME + ads.txt + pagefind
 	@mkdir -p build && printf '%s' "$$(git rev-parse --short HEAD 2>/dev/null || date +%s)" > build/asset-version.html
 	uv run python scripts/generate_modified.py
 	uv run zvc build
+	uv run python scripts/render_youtube.py
 	uv run python scripts/generate_tags.py
 	uv run python scripts/generate_git_meta.py
 	uv run python scripts/generate_post_index.py

@@ -5,7 +5,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 ## Build Commands
 
 ```bash
-make build    # Full build: modified dates + zvc + tags + git meta + post index + sitemap + rss + llms.txt + robots.txt + CNAME + ads.txt + pagefind
+make build    # Full build: modified dates + zvc + youtube embeds + tags + git meta + post index + sitemap + rss + llms.txt + robots.txt + CNAME + ads.txt + pagefind
 make clean    # Remove generated files in docs/
 make run      # Build and serve locally at http://localhost:8000 (PORT=9000 make run)
 make tags / git-meta / post-index / sitemap / rss / llms / search   # Partial builds
@@ -36,6 +36,7 @@ This is a personal tech blog (ash84.io) built with **zvc** (custom static site g
 0. `build/asset-version.html` ← `git rev-parse --short HEAD` (gitignored). Templates append it as `?v=` to CSS/JS URLs so a deploy busts the 10-minute GitHub Pages cache
 0b. `generate_modified.py` - `build/modified/{slug}.html` (gitignored) holding the git edit date for posts changed after `pub_date`. `post.html` includes it (`ignore missing`) for JSON-LD `dateModified`. Commits touching more than 20 posts (migrations, tag normalization) are ignored as bulk edits
 1. `zvc build` - Wipes `docs/`, parses frontmatter, converts markdown to HTML with `themes/{theme}/post.html`, copies theme `assets/` to `docs/assets/`
+1b. `render_youtube.py` - Replaces `<img>` tags whose `src` is a YouTube video (written as `![description|center](url)`) with an embed `<iframe>` in the built pages. Must run before `generate_rss.py`, which reads those pages
 2. `generate_tags.py` - Creates `/docs/tags/{tag}/index.html` pages (theme name read from `config.yaml`). `tag.html` emits `noindex` for tags with fewer than 2 posts
 3. `generate_git_meta.py` - `git log -- contents/` → `docs/meta/git.json` (home changelog, per-post history)
 4. `generate_post_index.py` - `docs/meta/posts.json` (newest first) for prev/next links
